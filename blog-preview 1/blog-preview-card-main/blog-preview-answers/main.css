@@ -48,9 +48,10 @@ background-color: var(---yellow);
 article{
    display: flex;
    flex-direction: column;
+   align-item: center;
      
    border:2px solid black;
-   width: min(90%, 400px);
+   width: min(80%, 400px);
    height: auto;
    padding: 15px 10px;
    /* margin: 15px 10px; */
@@ -66,7 +67,8 @@ background-color: var(---White);
    height: 100%;
 } */
 .image-wrapper img {
-   margin-left: 18px;
+   width: 95%;
+   margin-left: 9px;
    margin-bottom: 10px;
    border-radius: 16px;
 }
@@ -135,3 +137,4 @@ article p{
    }
 
 }
+
