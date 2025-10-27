@@ -48,8 +48,9 @@ background-color: var(---yellow);
 article{
    display: flex;
    flex-direction: column;
+     
    border:2px solid black;
-   width: 400px;
+   width: min(90%, 400px);
    height: auto;
    padding: 15px 10px;
    /* margin: 15px 10px; */
@@ -132,4 +133,5 @@ article p{
    p{
       color: blue;
    }
+
 }
